@@ -13,7 +13,7 @@ Registos | Total de crimes de violência doméstica registados, em dado ano, num
 Percentual_Distrital (%) | Percentual de crimes registados num determinado concelho relativamente ao distrito a que pertence
 Percentual_Total (%) | Percentual de crimes registados num determinado concelho relativamente ao total de crimes registados no país, num determinado ano
 Variacao_Anual | Diferença entre o total de crimes registados num dado ano com o ano transato
-Variacao_Longo_Prazo | Diferença (percentual) entre o numero de crimes registados num dado ano com o total de crimes registados no ano transato
+Variacao_Longo_Prazo | Diferença entre o numero de crimes registados num dado ano com o total de crimes registados 5 anos antes
 Variacao_Percentual_Anual  | Diferença (percentual) entre o total de crimes registados num dado ano com o ano transato
 Variacao_Percentual_Longo_Prazo | Diferença (percentual) entre o numero de crimes registados num dado ano com o total de crimes registados 5 anos antes
 Diferenca_Anual | Toma os valores "aumentou"/"diminuiu" e define se num dado concelho houve mais ou menos casos em relação ao ano anterior
