@@ -10,6 +10,7 @@ Ano | Ano a que respeitam os números reportados
 Concelho | Concelho a que respeitam os números reportados
 Distrito | Distrito a que respeitam os números reportados
 Registos | Total de crimes de violência doméstica registados, em dado ano, num determinado concelho
+Incidencia | Número de casos por 100 mil habitantes
 Percentual_Distrital (%) | Percentual de crimes registados num determinado concelho relativamente ao distrito a que pertence
 Percentual_Total (%) | Percentual de crimes registados num determinado concelho relativamente ao total de crimes registados no país, num determinado ano
 Variacao_Anual | Diferença entre o total de crimes registados num dado ano com o ano transato
