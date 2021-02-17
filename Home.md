@@ -26,7 +26,7 @@ Escolaridade | Nível de escolaridade mais frequente da população de um dado c
 Desemprego (%) | Percentagem da população do respetivo concelho que se encontra desempregada
 Magnitude_Salarial | Quantidade que indica a diferença entre o salário mínimo nacional e o remuneração base média (mensal) do respetivo concelho
 Poder_Compra | Indica o poder de compa per capita de uma determinada região
-Taxa_Bruta_Divorciabilidade | Número de divórcios por cada 1000 residentes 
-Taxa_Bruta_Nupcionalidade | Número de casamentos por cada 1000 residentes
+Taxa_Bruta_Divorcialidade | Número de divórcios por cada 1000 residentes 
+Taxa_Bruta_Nupcialidade | Número de casamentos por cada 1000 residentes
 Indice_de_Envelhecimento | Número de idosos por 100 jovens
 Densidade_Populacional | Número de habitantes por km^2
