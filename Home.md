@@ -31,6 +31,8 @@ Taxa_Bruta_Nupcialidade | Número de casamentos por cada 1000 residentes
 Indice_de_Envelhecimento | Número de idosos por 100 jovens
 Densidade_Populacional | Número de habitantes por km^2
 
+***
+
 ## Fonte: APAV
 
 Estatísticas de vítimas de violência doméstica 2013-2018
@@ -51,3 +53,7 @@ Duração da vitimação | 1-6 meses, 7 meses-1 ano, 2-6 anos, 7-11 anos, 12-25 
 Queixa/denúncia | Se houve ou não queixa/denúncia
 Local do crime | Residência comum, residência da vítima, lugar/via pública, residência do autor do crime, local trabalho, outro
 Tipo de facto criminoso | Nº total de factos criminosos por tipo
+
+Dimensão | Nº de factos criminosos | Nº de processos de apoio
+------------ | ------------- | -------------
+Género |  | X
