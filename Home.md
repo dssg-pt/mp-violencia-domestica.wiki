@@ -30,3 +30,24 @@ Taxa_Bruta_Divorcialidade | Número de divórcios por cada 1000 residentes
 Taxa_Bruta_Nupcialidade | Número de casamentos por cada 1000 residentes
 Indice_de_Envelhecimento | Número de idosos por 100 jovens
 Densidade_Populacional | Número de habitantes por km^2
+
+## Fonte: APAV
+
+Estatísticas de vítimas de violência doméstica 2013-2018
+
+Coluna | Descrição
+------------ | -------------
+Ano | Ano a que respeitam os números reportados
+Factos criminosos | Nº total de factos criminosos, em sentido lato e estrito
+Processos de apoio | Nº total de processos de apoio
+Género | Género da vítima / autor do crime do processo de apoio
+Relação da vítima com autor do crime | Cônjuge, companheiro, filho, ex-companheiro, progenitor, outro (referente aos processos de apoio)
+Idade | Idade da vítima / autor do crime no processo de apoio
+Estado civil | Estado civil da vítima / autor do crime no processo de apoio
+Tipo de família | Alargada, indivíduo isolado, monoparental, nuclear com filhos, nuclear sem filhos, reconstruída, outro
+Atividade económica | Desempregado, empregado, estudante, reformado, doméstico, incap p/ trabalho, outro (referente ao autor do crime)
+Tipo de vitimação | Continuada ou não continuada
+Duração da vitimação | 1-6 meses, 7 meses-1 ano, 2-6 anos, 7-11 anos, 12-25 anos, 26-40 anos, +40 anos
+Queixa/denúncia | Se houve ou não queixa/denúncia
+Local do crime | Residência comum, residência da vítima, lugar/via pública, residência do autor do crime, local trabalho, outro
+Tipo de facto criminoso | Nº total de factos criminosos por tipo
