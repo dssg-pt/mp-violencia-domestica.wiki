@@ -54,10 +54,16 @@ Queixa/denúncia | Se houve ou não queixa/denúncia
 Local do crime | Residência comum, residência da vítima, lugar/via pública, residência do autor do crime, local trabalho, outro
 Tipo de facto criminoso | Nº total de factos criminosos por tipo
 
-Dimensão | Nº de factos criminosos | Nº de vítimas (processos de apoio) | Nº de autores de crimes | Percentagem
------------- | ------------- | -------------
-Género |  |  | X
-Relação da vítima com o autor |  |  |  | X
-Idade |  | X |  | 
-Estado civil |  | X |  | 
-Tipo de família |  | X |  |
+Dimensão | Nº de factos criminosos | Nº de vítimas (processos de apoio) | Nº de autores de crimes | Percentagem | Por ano
+------------ | ------------- | ------------- | ------------- | -------------
+Género |  | X | X | X | 
+Relação da vítima com o autor |  |  |  | X | 
+Idade |  | X | X | X | X (apenas vítimas)
+Estado civil |  | X | X | X | X
+Tipo de família |  | X |  | X | X
+Atividade económica |  |  | X | X | X
+Tipo de vitimação |  |  | X | X | X
+Duração da vitimação (continuada) |  |  | X | X | X
+Queixa/denúncia |  |  | X | X | 
+Local do crime |  |  |  | X | 
+Tipo de vitimação | X |  |  | X | X
