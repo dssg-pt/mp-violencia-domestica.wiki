@@ -57,6 +57,11 @@ Tipo de facto criminoso | Nº total de factos criminosos por tipo
 Dimensão | Nº de factos criminosos | Nº de vítimas (processos de apoio) | Nº de autores de crimes | Percentagem | Por ano
 ------------ | ------------- | ------------- | ------------- | -------------
 Género |  | X | X | X | 
+
+
+Dimensão | Nº de factos criminosos | Nº de vítimas (processos de apoio) | Nº de autores de crimes | Percentagem | Por ano
+------------ | ------------- | ------------- | ------------- | -------------
+Género |  | X | X | X | 
 Relação da vítima com o autor |  |  |  | X | 
 Idade |  | X | X | X | X (apenas vítimas)
 Estado civil |  | X | X | X | X
